@@ -1,3 +1,4 @@
 Welcome to the waifu2x wiki!
 
-- [[Third-Party]]
+- [[Third Party]]
+- [[Server Guide]]
