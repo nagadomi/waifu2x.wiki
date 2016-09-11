@@ -53,4 +53,4 @@ waifu2xのAPIサーバーの前にはnginxのゲートウェイを置いてい�
 
   1. テンプレート`webgen/templates/index.html.erb`を編集
   2. `ruby webgen/gen.rb` で各言語のHTMLを生成
-  3. `./appendix/*.html`を確認
+  3. `./assets/*.html`を確認
