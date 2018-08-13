@@ -8,8 +8,8 @@ See `README.md`.
 
 See `appendix/waifu2x.upstart.conf`
 
-  1. sudo cp appendix/waifu2x.upstart.conf /etc/init/waifu2x_1
-  2. sudo initctl \<start|stop|restart\> waifu2x_1
+  1. `sudo cp appendix/waifu2x.upstart.conf /etc/init/waifu2x_1`
+  2. `sudo initctl \<start|stop|restart\> waifu2x_1`
 
 This upstart script calls `/home/ubuntu/waifu2x/appendix/run-web.sh`.
 
@@ -29,9 +29,9 @@ And, `purge_cache.sh` loads `~/.zshrc` at first line. If you are using bash or a
 
 See `appendix/waifu2x.nginx.conf`.
 
-  1. sudo cp appendix/waifu2x.nginx.conf /etc/nginx/sites-available/waifu2x.udp.jp (fill your domain)
-  2. sudo ln -s /etc/nginx/sites-available/waifu2x.udp.jp /etc/nginx/sites-enabled/
-  3. sudo service nginx restart
+  1. `sudo cp appendix/waifu2x.nginx.conf /etc/nginx/sites-available/waifu2x.udp.jp` (fill your domain)
+  2. `sudo ln -s /etc/nginx/sites-available/waifu2x.udp.jp /etc/nginx/sites-enabled/`
+  3. `sudo service nginx restart`
 
 Edit `/etc/nginx/sites-available/waifu2x.udp.jp ` for your env.
 I recommend to add `client_max_body_size 5242880` to `nginx.conf`. It is file size limits.
