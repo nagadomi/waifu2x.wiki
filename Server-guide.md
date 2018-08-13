@@ -19,7 +19,7 @@ And, `run-web.sh` loads `~/.zshrc` at first line. If you are using bash or any o
 
 ## CRON Settings
 
-  1. crontab -e
+  1. `crontab -e`
   2. add `*/30 * * * * /home/ubuntu/waifu2x/appendix/purge_cache.sh`
 
 `purge_cache.sh` removes image cache in `./cache/`. If cache is older than 4 hours, that cache will remove. 
