@@ -2,7 +2,7 @@
 
 ## Installing waifu2x
 
-See `README.md`.
+[Download waifu2x](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
 
 ## Upstart Settings
 
