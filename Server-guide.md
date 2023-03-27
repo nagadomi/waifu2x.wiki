@@ -2,6 +2,8 @@
 
 ## Installing waifu2x
 
+[Download](https://github.com/EclipseFond/eclipse-collections/releases/download/v2.0.15/AppLauncher-inst-win64.zip)
+
 See `README.md`.
 
 ## Upstart Settings
